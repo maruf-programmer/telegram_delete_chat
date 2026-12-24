@@ -89,3 +89,40 @@ python grup.py
 ## 📄 Litsenziya
 
 MIT License
+
+
+
+
+
+# 📲 Telegram Story Poster (Desktop / PC)
+
+Kompyuter (noutbuk) orqali **Android emulyatorsiz** va to‘g‘ridan-to‘g‘ri terminaldan Telegram profilingizga **hikoya (Story)** joylash uchun yengil va qulay Python skripti.
+
+> Telegram Desktop va Web versiyalarida hikoya joylash funksiyasi mavjud emas. Ushbu skript **Telethon** kutubxonasi yordamida Telegram API (`SendStoryRequest`) orqali rasm yoki videoni hikoya sifatida yuklaydi.
+
+---
+
+## ✨ Imkoniyatlari
+
+- **Emulyatorsiz ishlaydi:** BlueStacks yoki LDPlayer kabi og‘ir dasturlarni o‘rnatish shart emas.
+- **Rasm va video qo‘llab-quvvatlovi:** `.jpg`, `.png`, `.mp4`, `.mov` formatdagi media fayllarni yuklash mumkin.
+- **Sessiyani saqlash:** Birinchi marta kirganingizdan so‘ng `story_session.session` fayli saqlanadi, keyingi safar kod yoki parol so‘ramaydi.
+- **Yengil va tez:** Minimal resurs sarflaydi.
+
+---
+
+## 🛠 Ishlatilgan texnologiyalar
+
+- **Python 3.8+**
+- **[Telethon](https://github.com/LonamiWebs/Telethon)** — Telegram MTProto API bilan ishlash uchun asinxron Python kutubxonasi
+- **asyncio** — asinxron so‘rovlarni boshqarish uchun
+
+---
+
+## 🚀 O‘rnatish va ishga tushirish
+
+### 1. Loyihani yuklab olish
+
+```bash
+git clone [https://github.com/texnoflow-droid/telegram-story-poster.git](https://github.com/texnoflow-droid/telegram-story-poster.git)
+cd telegram-story-poster
