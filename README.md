@@ -95,7 +95,7 @@ MIT License
 
 
 # 📲 Telegram Story Poster (Desktop / PC)
-
+[https://github.com/maruf-programmer/telegram_delete_chat/blob/main/python_story.py]
 Kompyuter (noutbuk) orqali **Android emulyatorsiz** va to‘g‘ridan-to‘g‘ri terminaldan Telegram profilingizga **hikoya (Story)** joylash uchun yengil va qulay Python skripti.
 
 > Telegram Desktop va Web versiyalarida hikoya joylash funksiyasi mavjud emas. Ushbu skript **Telethon** kutubxonasi yordamida Telegram API (`SendStoryRequest`) orqali rasm yoki videoni hikoya sifatida yuklaydi.
